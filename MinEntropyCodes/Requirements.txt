@@ -1,0 +1,8 @@
+Author: Himanshu Badhani
+Linked manuscript: https://arxiv.org/abs/2604.01217
+
+Package required: Quantif Package version 0 . 5 . 1 from https://www.dr-qubit.org/matlab.html 
+
+The code generates the Choi state of a bipartite channel and caculates the uparrow and downarrow conditional min entropy of the Choi matrix as well as the conditional channel min-entropy
+
+Functions required (apart from the Quantif package) : HB_Choi,  HB_SminUp, HB_SminDown, HB_SminCond, HB_NoisyUnitary
